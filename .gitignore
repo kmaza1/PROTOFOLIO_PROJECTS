@@ -58,3 +58,12 @@ dist/
 *.zip
 *.tar.gz
 .cache/
+
+# Fichiers générés par LaTeX
+*.aux
+*.fdb_latexmk
+*.fls
+*.lot
+*.synctex.gz
+*.toc
+*.tex
