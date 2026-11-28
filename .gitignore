@@ -54,10 +54,7 @@ credentials.*
 build/
 dist/
 
-# ===== Divers =====
-*.zip
-*.tar.gz
-.cache/
+cache/
 
 # Fichiers générés par LaTeX
 *.aux
@@ -67,3 +64,4 @@ dist/
 *.synctex.gz
 *.toc
 *.tex
+=======
